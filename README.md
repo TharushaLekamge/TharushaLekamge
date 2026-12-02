@@ -1,22 +1,26 @@
-# Hi, I'm Tharusha Lekamge 👋
+<div align="center">
 
-<h3>
-  <a href="https://www.linkedin.com/in/tharusha-lekamge/">LinkedIn</a>
-  &nbsp;|&nbsp;
-  <a href="mailto:tharushalekamge@gmail.com">Email</a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/TharushaLekamge">GitHub</a>
-</h3>
+<img src="assets/header.svg" alt="Tharusha Lekamge: Software Engineer" width="100%">
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tharusha-lekamge/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tharushalekamge@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TharushaLekamge)
+
+</div>
+
+## 👋 About
 
 I'm a Software Engineer based in Colombo, Sri Lanka, focused on backend and full-stack development. I enjoy building scalable SaaS features, automation-heavy backend systems, and practical AI/ML applications that solve real-world problems.
 
 Most recently, I worked on backend systems for Poka, a SaaS platform for manufacturing enterprises, where I built and improved services using Django, FastAPI, PostgreSQL, AWS, DynamoDB, and analytics integrations.
 
-## Currently Learning
+## 📚 Currently Learning
 
 - **Data Engineering** through the [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) by DataTalksClub and dimensional modeling concepts from [Kimball Group](https://www.kimballgroup.com/).
 
-## What I work with
+## 🛠️ What I work with
 
 - **Backend:** Django, FastAPI, Node.js, REST API design, SaaS development
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui
@@ -25,7 +29,7 @@ Most recently, I worked on backend systems for Poka, a SaaS platform for manufac
 - **AI/ML & research:** PyTorch, GANs, computer vision, depth estimation, 3D reconstruction
 - **Core strengths:** Backend architecture, problem solving, team collaboration, AI-assisted development
 
-## Selected Projects
+## 🚀 Selected Projects
 
 - **Ray Weddings / Wedding Invite Platform** — Full-stack digital wedding invitation SaaS with a FastAPI backend and Next.js frontend, designed around wildcard subdomain routing, personalized event pages, guest RSVP flows, host dashboards, Cognito auth, and AWS/Vercel deployment.
 
@@ -43,14 +47,30 @@ Most recently, I worked on backend systems for Poka, a SaaS platform for manufac
 
 - **Wedasa** — Radiographic image viewer integrating PACS concepts for hospitals, with DICOM image viewing, image processing, and anomaly detection support.
 
-## Education & Research
+## 🤖 Personal Apps, Built Using AI
+
+> [!IMPORTANT]
+> **These apps were built using AI (Claude Code).** They have **no customers and no users beyond me**. Each one exists only to solve a problem I personally have. They are not products, not startups and not production-grade services. I'm listing them to be upfront about how I use AI-assisted development, not to claim commercial traction. The repositories are private.
+
+| App | What it does | Stack |
+|---|---|---|
+| 💸 **PocketChange** | Offline money manager for Android: accounts, budgets, recurring transactions, fixed deposits, bank SMS capture, and import from Money Manager exports. | Kotlin · Jetpack Compose · Room |
+| 🏋️ **LiftLog** | Deliberately simple workout tracker inspired by Strong: sets, rest timer, templates, history, CSV import/export. | Kotlin · Jetpack Compose · Room |
+| 🗓️ **DaySlot** | Daily schedule of colour-coded time slots with alarms, widgets, templates and a deep-work app blocker. | Kotlin · Jetpack Compose · Glance |
+| 📚 **My Book Shelf** | Tracks borrowed library books as spines on a bookrack; add by ISBN, mark as finished. | Kotlin · Android |
+| 🔒 **CycleLog** | Private pill and period log with discreet widgets and encrypted optional backup. Data stays on the phone. | Kotlin · Jetpack Compose |
+| 🎓 **Higher-Ed Tracker** | Local web app to track university applications, deadlines, checklists and recommenders, stored as plain files in git. | Python · uv |
+
+<sub>🧪 Status for all of the above: **personal use only · AI-assisted · zero customers**.</sub>
+
+## 🎓 Education & Research
 
 - **B.Sc. Eng. (Hons.) in Computer Science and Engineering**, University of Moratuwa
 - GPA: **3.74 / 4.00**
 - Dean's List: Semesters 1, 2, 3, 6, and 8
 - Research experience in monocular 3D reconstruction, low-light image enhancement, computer vision, and applied machine learning
 
-## Beyond Code
+## 🥋 Beyond Code
 
 - Department Representative, Department of Computer Science and Engineering, University of Moratuwa
 - Vice Captain, University of Moratuwa Taekwondo Team
