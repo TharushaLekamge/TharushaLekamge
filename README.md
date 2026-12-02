@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Tharusha Lekamge: Software Engineer" width="100%">
+<img src="assets/header.svg" alt="Tharusha Lekamge: Data Engineer" width="100%">
 
 <br>
 
@@ -12,9 +12,9 @@
 
 ## 👋 About
 
-I'm a Software Engineer based in Colombo, Sri Lanka, focused on backend and full-stack development. I enjoy building scalable SaaS features, automation-heavy backend systems, and practical AI/ML applications that solve real-world problems.
+I'm a Data Engineer based in Colombo, Sri Lanka, with a backend and full-stack software engineering background. I enjoy building scalable SaaS features, automation-heavy backend systems, and practical AI/ML applications that solve real-world problems.
 
-Most recently, I worked on backend systems for Poka, a SaaS platform for manufacturing enterprises, where I built and improved services using Django, FastAPI, PostgreSQL, AWS, DynamoDB, and analytics integrations.
+Currently, I'm a Data Engineer on the Integrations team at [PetDesk](https://petdesk.com), building data pipelines with Apache Airflow and .NET. Before that, I worked on backend systems for Poka, a SaaS platform for manufacturing enterprises, building services with Django, FastAPI, PostgreSQL, AWS, DynamoDB, and analytics integrations.
 
 ## 📚 Currently Learning
 
@@ -22,7 +22,8 @@ Most recently, I worked on backend systems for Poka, a SaaS platform for manufac
 
 ## 🛠️ What I work with
 
-- **Backend:** Django, FastAPI, Node.js, REST API design, SaaS development
+- **Data engineering:** Apache Airflow, data pipelines, system integrations
+- **Backend:** .NET, Django, FastAPI Django, FastAPI, Node.js, REST API design, SaaS development
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui
 - **Databases & datastores:** PostgreSQL, MySQL, MongoDB, DynamoDB, Redis
 - **Cloud & DevOps:** AWS Lambda, SQS, SES, Cognito, CloudWatch, Docker, GitHub Actions, GCP, Vercel
