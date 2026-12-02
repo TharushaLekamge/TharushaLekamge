@@ -32,7 +32,7 @@ Currently, I'm a Data Engineer on the Integrations team at [PetDesk](https://pet
 
 ## 🚀 Selected Projects
 
-- **Ray Weddings / Wedding Invite Platform** — Full-stack digital wedding invitation SaaS with a FastAPI backend and Next.js frontend, designed around wildcard subdomain routing, personalized event pages, guest RSVP flows, host dashboards, Cognito auth, and AWS/Vercel deployment.
+- **[Ray Weddings / Wedding Invite Platform](https://ray-weddings.com)** — Full-stack digital wedding invitation SaaS with a FastAPI backend and Next.js frontend, designed around wildcard subdomain routing, personalized event pages, guest RSVP flows, host dashboards, Cognito auth, and AWS/Vercel deployment.
 
 - **Wedding Invite Service** — FastAPI backend for a digital wedding invitation platform, with Python 3.12, Pydantic settings, AWS Secrets Manager-ready configuration, structured JSON logging, health endpoints, CI quality checks, CloudWatch alarms, and tenant-aware event resolution through host-header slug extraction.
 
