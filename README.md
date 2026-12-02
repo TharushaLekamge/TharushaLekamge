@@ -23,7 +23,7 @@ Currently, I'm a Data Engineer on the Integrations team at [PetDesk](https://pet
 ## 🛠️ What I work with
 
 - **Data engineering:** Apache Airflow, data pipelines, system integrations
-- **Backend:** .NET, Django, FastAPI Django, FastAPI, Node.js, REST API design, SaaS development
+- **Backend:** .NET, Django, FastAPI, Node.js, REST API design, SaaS development
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui
 - **Databases & datastores:** PostgreSQL, MySQL, MongoDB, DynamoDB, Redis
 - **Cloud & DevOps:** AWS Lambda, SQS, SES, Cognito, CloudWatch, Docker, GitHub Actions, GCP, Vercel
