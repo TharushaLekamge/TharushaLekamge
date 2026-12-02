@@ -58,7 +58,6 @@ Most recently, I worked on backend systems for Poka, a SaaS platform for manufac
 | 🏋️ **LiftLog** | Deliberately simple workout tracker inspired by Strong: sets, rest timer, templates, history, CSV import/export. | Kotlin · Jetpack Compose · Room |
 | 🗓️ **DaySlot** | Daily schedule of colour-coded time slots with alarms, widgets, templates and a deep-work app blocker. | Kotlin · Jetpack Compose · Glance |
 | 📚 **My Book Shelf** | Tracks borrowed library books as spines on a bookrack; add by ISBN, mark as finished. | Kotlin · Android |
-| 🔒 **CycleLog** | Private pill and period log with discreet widgets and encrypted optional backup. Data stays on the phone. | Kotlin · Jetpack Compose |
 | 🎓 **Higher-Ed Tracker** | Local web app to track university applications, deadlines, checklists and recommenders, stored as plain files in git. | Python · uv |
 
 <sub>🧪 Status for all of the above: **personal use only · AI-assisted · zero customers**.</sub>
